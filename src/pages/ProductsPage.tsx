@@ -123,18 +123,26 @@ export function ProductsPage({ onOpenQuoteModal, onNavigate }: ProductsPageProps
                       {product.name}
                     </h2>
 
-                    <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 line-clamp-3 leading-relaxed">
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-semibold text-blue-700 dark:text-blue-400">
+                      <span>{product.highlights[0]}</span>
+                      <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">·</span>
+                      <span>{product.highlights[1]}</span>
+                    </div>
+
+                    <p className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-400 mt-2.5 line-clamp-3 leading-relaxed">
                       {product.shortDescription}
                     </p>
 
                     {/* Features Snippet */}
                     <ul className="mt-4 space-y-1.5 text-xs text-slate-700 dark:text-slate-300 border-t border-slate-100 dark:border-slate-800 pt-3">
-                      {product.keyFeatures.slice(0, 2).map((feat, i) => (
-                        <li key={i} className="flex items-start gap-2">
-                          <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                          <span className="line-clamp-1">{feat}</span>
-                        </li>
-                      ))}
+                      <li className="flex items-start gap-2">
+                        <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                        <span className="line-clamp-1">{product.sectorSummary}</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                        <span className="line-clamp-1">{product.packingSummary}</span>
+                      </li>
                     </ul>
                   </div>
 

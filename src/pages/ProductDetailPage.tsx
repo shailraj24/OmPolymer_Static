@@ -1,5 +1,5 @@
-import { MessageCircle, Send, CheckCircle2, ChevronRight, ArrowLeft, Shield, Box, Sparkles } from 'lucide-react';
-import { PRODUCTS, Product } from '../data/products';
+import { MessageCircle, Send, CheckCircle2, ChevronRight, ArrowLeft, Shield, Sparkles, Ruler, Layers, Sun, Package } from 'lucide-react';
+import { PRODUCTS } from '../data/products';
 import { COMPANY_INFO } from '../data/company';
 
 interface ProductDetailPageProps {
@@ -89,9 +89,25 @@ export function ProductDetailPage({ productId, onOpenQuoteModal, onNavigate }: P
                 {product.name}
               </h1>
 
-              <p className="text-base text-slate-600 dark:text-slate-300 mt-4 leading-relaxed">
+              <p className="text-[15px] sm:text-base text-slate-600 dark:text-slate-300 mt-4 leading-relaxed">
                 {product.shortDescription}
               </p>
+
+              {/* Scannable Key Highlights Row */}
+              <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                {product.highlights.map((item, idx) => (
+                  <div
+                    key={idx}
+                    className="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 text-xs font-semibold text-slate-800 dark:text-slate-200"
+                  >
+                    {idx === 0 && <Ruler className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />}
+                    {idx === 1 && <Layers className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />}
+                    {idx === 2 && <Sun className="w-3.5 h-3.5 text-amber-500 shrink-0" />}
+                    {idx >= 3 && <Shield className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />}
+                    <span className="leading-snug">{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
             {/* Quick Specs Strip */}
@@ -163,11 +179,40 @@ export function ProductDetailPage({ productId, onOpenQuoteModal, onNavigate }: P
             {/* Left 7 cols: In-Depth Description */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-2xl font-bold text-slate-900 dark:text-white tracking-tight">
-                Detailed Product Description & Engineering
+                Product Overview & Description
               </h2>
-              <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-                {product.fullDescription}
-              </p>
+              <div className="space-y-4">
+                {product.fullDescriptionParagraphs.map((paragraph, idx) => (
+                  <p
+                    key={idx}
+                    className="text-[15px] sm:text-base text-slate-700 dark:text-slate-300 leading-[1.75]"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+
+              {/* Quick Packing & Bulk Supply Summary */}
+              <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+                    <Package className="w-4 h-4" />
+                  </div>
+                  <div className="text-xs sm:text-sm">
+                    <span className="font-bold text-slate-900 dark:text-white block">Packaging Options</span>
+                    <span className="text-slate-600 dark:text-slate-400 leading-snug">{product.packingSummary}</span>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                    <Layers className="w-4 h-4" />
+                  </div>
+                  <div className="text-xs sm:text-sm">
+                    <span className="font-bold text-slate-900 dark:text-white block">Primary Sectors</span>
+                    <span className="text-slate-600 dark:text-slate-400 leading-snug">{product.sectorSummary}</span>
+                  </div>
+                </div>
+              </div>
 
               <div className="p-6 rounded-2xl bg-blue-50/50 dark:bg-blue-950/20 border border-blue-200/60 dark:border-blue-900/40 space-y-2">
                 <h4 className="text-sm font-bold text-blue-900 dark:text-blue-300">

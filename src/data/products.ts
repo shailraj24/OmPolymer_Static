@@ -5,6 +5,10 @@ export interface Product {
   polymerType: 'Polyethylene (PE / HDPE)' | 'Polypropylene (PP)' | 'Polypropylene Multifilament' | 'Polyester';
   shortDescription: string;
   fullDescription: string;
+  fullDescriptionParagraphs: string[];
+  highlights: string[];
+  sectorSummary: string;
+  packingSummary: string;
   materialInfo: string;
   keyFeatures: string[];
   benefits: string[];
@@ -22,8 +26,23 @@ export const PRODUCTS: Product[] = [
     name: 'PE Fishing Twine',
     category: 'Twines',
     polymerType: 'Polyethylene (PE / HDPE)',
-    shortDescription: 'High-tenacity virgin HDPE fishing twine engineered for superior saltwater resistance, high knot integrity, and long service life in marine netting.',
-    fullDescription: 'Our PE Fishing Twine is manufactured from 100% prime-grade High-Density Polyethylene (HDPE) resin with specialized UV inhibitors. Developed specifically for commercial and artisanal fishermen, trawlers, and aquaculture facilities, this twine delivers superior abrasion resistance against seabed friction, boat gunwales, and heavy hauling equipment. Because polyethylene does not absorb water, the twine retains its exact weight, flexibility, and breaking strength in both fresh and saltwater environments.',
+    shortDescription: 'Virgin HDPE fishing twine made in Dhoraji, Gujarat in 0.75 mm to 4.0 mm diameters (3-ply to 30-ply) for strong knot grip, UV resistance, and saltwater durability.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a PE Fishing Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from 100% virgin high-density polyethylene (HDPE), twisted into uniform 3-strand and multi-ply constructions from 3-ply up to 30-ply in diameters from 0.75 mm to 4.0 mm. It is known for its strength, durability, and UV resistance, with a tight, smooth finish that resists abrasion, moisture, and marine chemicals.',
+      'Because HDPE does not absorb water, the twine stays lightweight and keeps its strength and flexibility even when wet. That makes it a dependable choice for commercial fishing nets, net mending, aquaculture fish pens, sports netting, and greenhouse crop support. It is UV stabilized as standard, so it also holds up well through long hours of outdoor and coastal sun exposure.',
+      'Backed by 13 years of manufacturing experience, we supply buyers for coastal, industrial, and bulk requirements. You can order it in ocean blue, dark green, fluorescent yellow, bright orange, natural white, or custom colors, packed in 100 g, 200 g, 500 g, or 1 kg spools, hanks, or custom packing. Custom diameters and ply options are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a PE Fishing Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from 100% virgin high-density polyethylene (HDPE), twisted into uniform 3-strand and multi-ply constructions from 3-ply up to 30-ply in diameters from 0.75 mm to 4.0 mm. It is known for its strength, durability, and UV resistance, with a tight, smooth finish that resists abrasion, moisture, and marine chemicals. Because HDPE does not absorb water, the twine stays lightweight and keeps its strength and flexibility even when wet. That makes it a dependable choice for commercial fishing nets, net mending, aquaculture fish pens, sports netting, and greenhouse crop support. It is UV stabilized as standard, so it also holds up well through long hours of outdoor and coastal sun exposure. Backed by 13 years of manufacturing experience, we supply buyers for coastal, industrial, and bulk requirements. You can order it in ocean blue, dark green, fluorescent yellow, bright orange, natural white, or custom colors, packed in 100 g, 200 g, 500 g, or 1 kg spools, hanks, or custom packing. Custom diameters and ply options are also available for bulk and export orders.',
+    highlights: [
+      '0.75 mm – 4.0 mm',
+      '3-Ply to 30-Ply Twisted',
+      'UV Resistant',
+      'Floats in Water',
+      'Fishing · Aquaculture · Outdoor',
+      '13 Yrs Experience'
+    ],
+    sectorSummary: 'Fishing · Aquaculture · Outdoor',
+    packingSummary: 'Spools (100g, 200g, 500g, 1kg), Hanks & Custom Packing',
     materialInfo: '100% virgin High-Density Polyethylene (HDPE) masterbatch with hindered amine light stabilizers (HALS) UV protection. Zero moisture absorption (0.01%), specific gravity ~0.95 (floats in water).',
     keyFeatures: [
       '100% Virgin High-Density Polyethylene (HDPE) construction',
@@ -70,8 +89,23 @@ export const PRODUCTS: Product[] = [
     name: 'PE Twisted Twine',
     category: 'Twines',
     polymerType: 'Polyethylene (PE / HDPE)',
-    shortDescription: 'Multi-purpose polyethylene twisted twine with balanced twist geometry, high tensile strength, and exceptional weather endurance.',
-    fullDescription: 'OM Polymer PE Twisted Twine is an all-purpose industrial and packaging cord engineered from select polyethylene polymers. Built with a high-torque, balanced twist, it resists unraveling when cut and provides consistent knot security under load. Widely utilized across agriculture, industrial packaging, warehousing, and construction, this twine provides reliable bundling performance while remaining flexible and cost-effective.',
+    shortDescription: 'Balanced-twist polyethylene twine in 1.0 mm to 5.0 mm thickness for reliable tying, packaging, agriculture, and all-weather outdoor use.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a PE Twisted Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from virgin polyethylene and HDPE blends, formed into a balanced S-twist or Z-twist construction in thicknesses from 1.0 mm to 5.0 mm. It is known for its tensile strength, clean finish, and knot security, with a smooth surface that resists unraveling, moisture, oils, and soil microorganisms.',
+      'Because polyethylene does not absorb water, the twine maintains consistent length, flexibility, and holding strength through rain, heat, and humid storage. That makes it a dependable choice for crop tying, vineyard support, carton binding, pallet bundling, and construction line marking. It is UV stabilized for reliable performance during continuous open-field and outdoor use.',
+      'With 13 years of manufacturing experience, we supply buyers across agriculture, logistics, and building trades. You can order it in bright orange, industrial blue, yellow, white, black, or custom colors, packed in cylindrical coils, spools, bundles, or custom packing. Custom thicknesses and roll weights are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a PE Twisted Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from virgin polyethylene and HDPE blends, formed into a balanced S-twist or Z-twist construction in thicknesses from 1.0 mm to 5.0 mm. It is known for its tensile strength, clean finish, and knot security, with a smooth surface that resists unraveling, moisture, oils, and soil microorganisms. Because polyethylene does not absorb water, the twine maintains consistent length, flexibility, and holding strength through rain, heat, and humid storage. That makes it a dependable choice for crop tying, vineyard support, carton binding, pallet bundling, and construction line marking. It is UV stabilized for reliable performance during continuous open-field and outdoor use. With 13 years of manufacturing experience, we supply buyers across agriculture, logistics, and building trades. You can order it in bright orange, industrial blue, yellow, white, black, or custom colors, packed in cylindrical coils, spools, bundles, or custom packing. Custom thicknesses and roll weights are also available for bulk and export orders.',
+    highlights: [
+      '1.0 mm – 5.0 mm',
+      'Balanced S/Z Twist',
+      'UV Resistant',
+      'High Knot Security',
+      'Agriculture · Packaging · Site Use',
+      'Custom Bulk Orders'
+    ],
+    sectorSummary: 'Agriculture · Packaging · Construction',
+    packingSummary: 'Cylindrical Coils, Spools, Bundles & Custom Packing',
     materialInfo: 'Formulated with virgin Polyethylene and HDPE blends, offering high tensile tenacity with balanced elongation to absorb impact shock without sudden snapping.',
     keyFeatures: [
       'Precision-engineered balanced twist prevents kinking and back-twisting',
@@ -114,8 +148,23 @@ export const PRODUCTS: Product[] = [
     name: 'Polyethylene (PE) Rope',
     category: 'Ropes',
     polymerType: 'Polyethylene (PE / HDPE)',
-    shortDescription: 'Heavy-duty 3-strand twisted PE rope delivering outstanding floating capability, UV resistance, and abrasion durability for marine and industrial rigging.',
-    fullDescription: 'Our Polyethylene (PE) Rope is a workhorse synthetic line manufactured using precision 3-strand or 4-strand hawser lay extrusion. Featuring a specific gravity lower than water (0.95), it stays buoyant on surface waters, making it indispensable for marine mooring, commercial fishing, port facilities, and agricultural boundary rigging. The firm, compact lay provides high resistance to abrasive surfaces while preserving flexibility across seasonal temperature swings.',
+    shortDescription: 'Floating 3-strand and 4-strand HDPE rope in 4 mm to 28 mm diameters with UV stabilization, moisture resistance, and lasting strength.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a Polyethylene (PE) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% virgin high-density polyethylene monofilament strands, twisted into a 3-strand or 4-strand hawser-laid construction in diameters from 4 mm to 28 mm. It is known for its strength, durability, and UV resistance, with a smooth, firm surface that resists abrasion, moisture, and chemicals.',
+      'Because HDPE does not absorb water, the rope floats naturally and keeps its strength and flexibility even when wet. That makes it a dependable choice for fishing nets, boat mooring, agricultural fencing, greenhouse support, and industrial tie-downs. It is UV stabilized as standard, so it also holds up well through long outdoor and marine use.',
+      'With 13 years of manufacturing experience, we supply buyers across marine, farming, and industrial sectors. You can order it in vibrant yellow, ocean blue, emerald green, orange, white, or custom colors, packed in 100 m, 200 m, and 300 m coils or custom packing. Custom diameters and lengths are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a Polyethylene (PE) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% virgin high-density polyethylene monofilament strands, twisted into a 3-strand or 4-strand hawser-laid construction in diameters from 4 mm to 28 mm. It is known for its strength, durability, and UV resistance, with a smooth, firm surface that resists abrasion, moisture, and chemicals. Because HDPE does not absorb water, the rope floats naturally and keeps its strength and flexibility even when wet. That makes it a dependable choice for fishing nets, boat mooring, agricultural fencing, greenhouse support, and industrial tie-downs. It is UV stabilized as standard, so it also holds up well through long outdoor and marine use. With 13 years of manufacturing experience, we supply buyers across marine, farming, and industrial sectors. You can order it in vibrant yellow, ocean blue, emerald green, orange, white, or custom colors, packed in 100 m, 200 m, and 300 m coils or custom packing. Custom diameters and lengths are also available for bulk and export orders.',
+    highlights: [
+      '4 mm – 28 mm',
+      '3 Strand & 4 Strand',
+      'UV Resistant',
+      'Floats on Water',
+      'Marine · Agriculture · Industrial',
+      'Custom Bulk Orders'
+    ],
+    sectorSummary: 'Marine · Fishing · Industrial',
+    packingSummary: '100m, 200m, 300m Coils & Custom Packing',
     materialInfo: '100% virgin High-Density Polyethylene monofilament yarns, extruded with thermal and UV stabilizer masterbatch.',
     keyFeatures: [
       'Positive buoyancy – floats continuously on freshwater and seawater',
@@ -144,7 +193,7 @@ export const PRODUCTS: Product[] = [
     ],
     technicalSpecs: [
       { label: 'Material', value: 'High Density Polyethylene (HDPE)' },
-      { label: 'Construction', value: '3-Strand Hawser Laid / Twisted' },
+      { label: 'Construction', value: '3-Strand & 4-Strand Hawser Laid' },
       { label: 'Diameter Range', value: '4 mm to 28 mm' },
       { label: 'Standard Length', value: '100m, 200m, 300m coils' },
       { label: 'Specific Gravity', value: '0.95 (Floats)' },
@@ -159,8 +208,23 @@ export const PRODUCTS: Product[] = [
     name: 'Polypropylene (PP) Rope',
     category: 'Ropes',
     polymerType: 'Polypropylene (PP)',
-    shortDescription: 'Versatile, lightweight, high-strength 3-strand PP rope engineered for commercial marine, transport, construction, and general utility.',
-    fullDescription: 'OM Polymer Polypropylene (PP) Rope is produced from high-tenacity polypropylene granules engineered into durable split-film or monofilament tapes. Offering an optimal strength-to-weight ratio, this rope floats naturally on water (specific gravity 0.91) and exhibits zero water absorption. Widely acclaimed for its chemical resilience and low moisture retention, it serves as the trusted choice for transport cargo lashing, construction utility lines, and harbor operations.',
+    shortDescription: 'Lightweight, high-strength 3-strand PP rope in 4 mm to 32 mm diameters built for cargo lashing, construction safety, and harbor utility.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a Polypropylene (PP) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% high-tenacity polypropylene granules processed into durable twisted split-film or monofilament tapes, in diameters from 4 mm to 32 mm. It is known for its strong weight-to-strength ratio, chemical resistance, and lasting durability, with a firm, easy-to-handle finish.',
+      'Because polypropylene does not absorb water, the rope floats naturally (specific gravity 0.91) and will not rot, shrink, or stiffen in wet weather. That makes it a dependable choice for truck cargo lashing, trailer tarp tie-downs, construction safety barriers, harbor towing, and farm utility. It is UV stabilized as standard, so it performs reliably through prolonged outdoor exposure.',
+      'Backed by 13 years of manufacturing experience, we supply buyers across transport, construction, and marine distribution. You can order it in royal blue, bright yellow, signal red, green, black, white, or custom colors, packed in 100 m and 220 m coils or custom packing. Custom diameters and coil lengths are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a Polypropylene (PP) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% high-tenacity polypropylene granules processed into durable twisted split-film or monofilament tapes, in diameters from 4 mm to 32 mm. It is known for its strong weight-to-strength ratio, chemical resistance, and lasting durability, with a firm, easy-to-handle finish. Because polypropylene does not absorb water, the rope floats naturally (specific gravity 0.91) and will not rot, shrink, or stiffen in wet weather. That makes it a dependable choice for truck cargo lashing, trailer tarp tie-downs, construction safety barriers, harbor towing, and farm utility. It is UV stabilized as standard, so it performs reliably through prolonged outdoor exposure. Backed by 13 years of manufacturing experience, we supply buyers across transport, construction, and marine distribution. You can order it in royal blue, bright yellow, signal red, green, black, white, or custom colors, packed in 100 m and 220 m coils or custom packing. Custom diameters and coil lengths are also available for bulk and export orders.',
+    highlights: [
+      '4 mm – 32 mm',
+      '3 Strand Twisted',
+      'UV Resistant',
+      'Lightweight & Floats',
+      'Transport · Construction · Marine',
+      'Custom Coil Lengths'
+    ],
+    sectorSummary: 'Transport · Construction · Marine',
+    packingSummary: '100m, 220m Coils & Custom Packing',
     materialInfo: 'High-tenacity Polypropylene (PP) homopolymer with antioxidants and UV protective compounds.',
     keyFeatures: [
       'Ultra-lightweight with specific gravity of 0.91 (floats effortlessly)',
@@ -203,8 +267,23 @@ export const PRODUCTS: Product[] = [
     name: 'Baler Twine',
     category: 'Twines',
     polymerType: 'Polypropylene (PP)',
-    shortDescription: 'Heavy-duty agricultural polypropylene baler twine engineered for high knot strength, smooth feeding, and tight bale compaction.',
-    fullDescription: 'Our Agricultural Baler Twine is manufactured from high-tenacity fibrillated polypropylene film, precisely calibrated for round balers, conventional square balers, and heavy high-density baling equipment. Engineered to run seamlessly through automatic baler knotter mechanisms without shredding or bird-nesting, it ensures tight, stable bales that withstand field handling, transport vibration, and extended outdoor stack storage.',
+    shortDescription: 'High-tenacity fibrillated PP baler twine from 12,000 to 70,000 denier for tight knot security, smooth baler feeding, and outdoor bale storage.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is an Agricultural Baler Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from high-tenacity fibrillated polypropylene film, precisely calibrated from 12,000 to 70,000 denier for round balers, square balers, and heavy compaction machines. It is known for its uniform thickness, strong knot holding, and reliable durability without shredding or jamming inside automatic knotters.',
+      'Because polypropylene resists moisture, rot, and soil microbes, the twine holds bales tightly through field handling, transport vibration, and seasonal outdoor stacking. That makes it a dependable choice for hay, straw, silage, alfalfa, sugarcane residue, and industrial recycling bales. It is UV stabilized as standard to endure intense open-field sunlight.',
+      'With 13 years of manufacturing experience, we supply farmers, harvesting contractors, and recycling units across domestic and export markets. You can order it in high-vis orange, industrial blue, bright yellow, natural white, or custom colors, packed in 5 kg to 10 kg inside-feed spools or custom packing. Custom denier and runnage specifications are also available for bulk orders.'
+    ],
+    fullDescription: 'OM Polymer is an Agricultural Baler Twine manufacturer and supplier based in Dhoraji, Gujarat. We make this twine from high-tenacity fibrillated polypropylene film, precisely calibrated from 12,000 to 70,000 denier for round balers, square balers, and heavy compaction machines. It is known for its uniform thickness, strong knot holding, and reliable durability without shredding or jamming inside automatic knotters. Because polypropylene resists moisture, rot, and soil microbes, the twine holds bales tightly through field handling, transport vibration, and seasonal outdoor stacking. That makes it a dependable choice for hay, straw, silage, alfalfa, sugarcane residue, and industrial recycling bales. It is UV stabilized as standard to endure intense open-field sunlight. With 13 years of manufacturing experience, we supply farmers, harvesting contractors, and recycling units across domestic and export markets. You can order it in high-vis orange, industrial blue, bright yellow, natural white, or custom colors, packed in 5 kg to 10 kg inside-feed spools or custom packing. Custom denier and runnage specifications are also available for bulk orders.',
+    highlights: [
+      '12,000 – 70,000 Denier',
+      'Fibrillated Twisted Tape',
+      'UV Stabilized',
+      'High Knot Strength',
+      'Agriculture · Baling · Recycling',
+      '5 kg – 10 kg Spools'
+    ],
+    sectorSummary: 'Agriculture · Baling · Recycling',
+    packingSummary: 'Inside-Feed Spools (5 kg – 10 kg) & Custom Packing',
     materialInfo: 'High-tenacity fibrillated Polypropylene (PP) with enhanced UV stabilizers formulated for prolonged agricultural solar exposure.',
     keyFeatures: [
       'High knot tenacity designed for heavy mechanical knotter systems',
@@ -247,8 +326,23 @@ export const PRODUCTS: Product[] = [
     name: 'Polypropylene Multifilament Rope (PPMF)',
     category: 'Ropes',
     polymerType: 'Polypropylene Multifilament',
-    shortDescription: 'Ultra-smooth, flexible PPMF rope woven from continuous multifilament yarns, offering soft hand-feel, high tensile strength, and zero water absorption.',
-    fullDescription: 'OM Polymer Polypropylene Multifilament (PPMF) Rope represents the pinnacle of operator comfort and high performance. Built from hundreds of fine, continuous filament polypropylene fibers, PPMF offers the soft, supple touch of natural fiber or nylon while maintaining the lightweight, water-floating characteristics of polypropylene. It glides effortlessly over pulleys, guides, and hands without generating friction burns or stiffness.',
+    shortDescription: 'Soft, silky PPMF rope in 4 mm to 24 mm diameters combining continuous multifilament comfort, easy knotting, and zero water absorption.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a Polypropylene Multifilament (PPMF) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% continuous filament polypropylene (FDY) yarns, constructed in 3-strand twisted or 8/16-plait braided profiles in diameters from 4 mm to 24 mm. It is known for its soft, supple hand feel, high strength, and smooth surface that resists abrasion, mildew, and chemical corrosion.',
+      'Because polypropylene does not absorb water, the rope floats lightly and never hardens or stiffens after getting wet. That makes it a dependable choice for telecom conduit pull lines, yacht and fender lines, livestock leads, hoist draw cords, and commercial barrier ropes. It handles effortlessly over pulleys and hands, making frequent tying and untying quick and comfortable.',
+      'With 13 years of manufacturing experience, we supply buyers across telecom, marine, equestrian, and industrial sectors. You can order it in pure white, deep black, navy blue, silver gray, crimson red, or custom colors, packed in coils, spools, or custom packing. Custom diameters and braided constructions are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a Polypropylene Multifilament (PPMF) Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% continuous filament polypropylene (FDY) yarns, constructed in 3-strand twisted or 8/16-plait braided profiles in diameters from 4 mm to 24 mm. It is known for its soft, supple hand feel, high strength, and smooth surface that resists abrasion, mildew, and chemical corrosion. Because polypropylene does not absorb water, the rope floats lightly and never hardens or stiffens after getting wet. That makes it a dependable choice for telecom conduit pull lines, yacht and fender lines, livestock leads, hoist draw cords, and commercial barrier ropes. It handles effortlessly over pulleys and hands, making frequent tying and untying quick and comfortable. With 13 years of manufacturing experience, we supply buyers across telecom, marine, equestrian, and industrial sectors. You can order it in pure white, deep black, navy blue, silver gray, crimson red, or custom colors, packed in coils, spools, or custom packing. Custom diameters and braided constructions are also available for bulk and export orders.',
+    highlights: [
+      '4 mm – 24 mm',
+      'Twisted & 8/16-Plait',
+      'Soft & Flexible',
+      'Zero Water Uptake',
+      'Telecom · Marine · Livestock',
+      'Custom Colors & Packing'
+    ],
+    sectorSummary: 'Telecom · Marine · Livestock',
+    packingSummary: 'Coils, Spools & Custom Packing',
     materialInfo: '100% continuous Polypropylene Multifilament (FDY) yarns with micro-fiber filament matrix.',
     keyFeatures: [
       'Exceptionally soft, silky hand feel; gentle on hands and delicate surfaces',
@@ -292,8 +386,23 @@ export const PRODUCTS: Product[] = [
     name: 'Polypropylene Tiger Rope',
     category: 'Ropes',
     polymerType: 'Polypropylene (PP)',
-    shortDescription: 'High-visibility yellow and black striped 3-strand PP rope engineered with aggressive grip and maximum abrasion resistance for rugged marine and transport operations.',
-    fullDescription: 'Recognized worldwide for its distinctive high-contrast yellow-and-black spiral stripe, Polypropylene Tiger Rope (also known as Danline or Tiger Line) is purpose-built for the most demanding physical environments. Manufactured from coarse, high-tenacity polypropylene split-film and monofilament fibers, it delivers exceptional surface friction for a firm, slip-proof grip even in wet, oily, or icy conditions. Its rugged construction withstands constant scraping across rough docks, asphalt, and cargo decks.',
+    shortDescription: 'High-visibility yellow-and-black striped 3-strand PP rope in 6 mm to 28 mm diameters engineered for strong grip and heavy abrasion.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a Polypropylene Tiger Rope manufacturer and supplier based in Dhoraji, Gujarat. Also known as Danline or Tiger Line, we make this rope from high-tenacity polypropylene split-film and monofilament fibers, twisted into a rugged 3-strand construction in diameters from 6 mm to 28 mm. It is known for its high-visibility yellow-and-black spiral pattern, firm grip, and heavy-duty abrasion resistance against rough docks, asphalt, and cargo beds.',
+      'Because polypropylene does not absorb water, the rope floats naturally and maintains reliable slip-proof handling in wet, oily, or demanding outdoor conditions. That makes it a dependable choice for flatbed truck tie-downs, marine mooring, lobster and crab pot marker lines, construction safety cordons, and harvest hauling. It is UV stabilized as standard, so it resists rot, grease, and long sun exposure.',
+      'With 13 years of manufacturing experience, we supply buyers across freight transport, offshore fishing, and construction sectors. You can order it in the classic yellow with black spiral tracer or custom marker combinations, packed in coils or custom packing. Custom diameters and coil lengths are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a Polypropylene Tiger Rope manufacturer and supplier based in Dhoraji, Gujarat. Also known as Danline or Tiger Line, we make this rope from high-tenacity polypropylene split-film and monofilament fibers, twisted into a rugged 3-strand construction in diameters from 6 mm to 28 mm. It is known for its high-visibility yellow-and-black spiral pattern, firm grip, and heavy-duty abrasion resistance against rough docks, asphalt, and cargo beds. Because polypropylene does not absorb water, the rope floats naturally and maintains reliable slip-proof handling in wet, oily, or demanding outdoor conditions. That makes it a dependable choice for flatbed truck tie-downs, marine mooring, lobster and crab pot marker lines, construction safety cordons, and harvest hauling. It is UV stabilized as standard, so it resists rot, grease, and long sun exposure. With 13 years of manufacturing experience, we supply buyers across freight transport, offshore fishing, and construction sectors. You can order it in the classic yellow with black spiral tracer or custom marker combinations, packed in coils or custom packing. Custom diameters and coil lengths are also available for bulk and export orders.',
+    highlights: [
+      '6 mm – 28 mm',
+      '3 Strand Regular Lay',
+      'High-Vis Grip',
+      'Heavy-Duty Abrasion',
+      'Transport · Fishing · Construction',
+      'Custom Bulk Orders'
+    ],
+    sectorSummary: 'Transport · Fishing · Construction',
+    packingSummary: 'Coils & Custom Packing',
     materialInfo: 'High-tenacity polypropylene Danline / split-film composite with UV stabilizers and high-contrast carbon black marker tracers.',
     keyFeatures: [
       'High-contrast yellow and black pattern for instant safety visibility',
@@ -336,8 +445,23 @@ export const PRODUCTS: Product[] = [
     name: 'HDPE Tarpaulin',
     category: 'Tarpaulins',
     polymerType: 'Polyethylene (PE / HDPE)',
-    shortDescription: '100% waterproof, heavy-duty multi-layer laminated HDPE woven tarpaulins with reinforced heat-sealed hems and rustproof eyelets for all-weather outdoor protection.',
-    fullDescription: 'OM Polymer HDPE Tarpaulins are engineered to provide impenetrable weather defense for agricultural yields, industrial goods, transport vehicles, and infrastructure projects. Manufactured by extruding high-tensile HDPE tapes, weaving them into a tight rip-resistant matrix, and laminating both sides with durable LDPE film, our tarpaulins create a 100% waterproof and windproof barrier. All edges are reinforced with enclosed polymer rope hems and punched with heavy-duty rustproof eyelets for secure tie-down.',
+    shortDescription: '100% waterproof double-sided laminated HDPE woven tarpaulin from 90 GSM to 400 GSM with reinforced hems and rustproof eyelets.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is an HDPE Tarpaulin manufacturer and supplier based in Dhoraji, Gujarat. We make these sheets from high-tensile woven HDPE base fabric laminated on both sides with durable LDPE coating, in weights from 90 GSM to 400 GSM. Each tarpaulin is heat-sealed with reinforced rope hems and rustproof eyelets roughly every meter, known for its waterproofing, tear resistance, and UV durability.',
+      'Because the multi-layer polyethylene lamination blocks rain, wind, dust, and mildew completely, the tarpaulin protects valuable goods through monsoon seasons and harsh transit. That makes it a dependable choice for grain and crop covers, open flatbed truck covers, construction curing enclosures, temporary shelters, and machinery storage. It is UV stabilized as standard to resist sun cracking, peeling, and fading outdoors.',
+      'With 13 years of manufacturing experience, we supply buyers across agriculture, transport, warehousing, and infrastructure sectors. You can order it in ocean blue/silver, olive green/dark green, yellow/black, silver/black, or custom colors, folded and packed neatly for transport. Custom sheet sizes, GSM grades, and export packing are also available for bulk orders.'
+    ],
+    fullDescription: 'OM Polymer is an HDPE Tarpaulin manufacturer and supplier based in Dhoraji, Gujarat. We make these sheets from high-tensile woven HDPE base fabric laminated on both sides with durable LDPE coating, in weights from 90 GSM to 400 GSM. Each tarpaulin is heat-sealed with reinforced rope hems and rustproof eyelets roughly every meter, known for its waterproofing, tear resistance, and UV durability. Because the multi-layer polyethylene lamination blocks rain, wind, dust, and mildew completely, the tarpaulin protects valuable goods through monsoon seasons and harsh transit. That makes it a dependable choice for grain and crop covers, open flatbed truck covers, construction curing enclosures, temporary shelters, and machinery storage. It is UV stabilized as standard to resist sun cracking, peeling, and fading outdoors. With 13 years of manufacturing experience, we supply buyers across agriculture, transport, warehousing, and infrastructure sectors. You can order it in ocean blue/silver, olive green/dark green, yellow/black, silver/black, or custom colors, folded and packed neatly for transport. Custom sheet sizes, GSM grades, and export packing are also available for bulk orders.',
+    highlights: [
+      '90 – 400 GSM',
+      'Double-Sided Laminated',
+      '100% Waterproof',
+      'UV Resistant',
+      'Agriculture · Transport · Storage',
+      'Custom Sheet Sizes'
+    ],
+    sectorSummary: 'Agriculture · Transport · Storage',
+    packingSummary: 'Folded Sheets, Bundles & Custom Sizes',
     materialInfo: 'Virgin High-Density Polyethylene (HDPE) woven base fabric with double-sided Low-Density Polyethylene (LDPE) coating and masterbatch UV inhibitors.',
     keyFeatures: [
       '100% waterproof and moisture impermeable multi-layer lamination',
@@ -382,8 +506,23 @@ export const PRODUCTS: Product[] = [
     name: 'Polyester Rope',
     category: 'Ropes',
     polymerType: 'Polyester',
-    shortDescription: 'High-tenacity, low-stretch polyester rope delivering superior abrasion resistance, extreme UV endurance, and dependable heavy-load stability in demanding marine and industrial environments.',
-    fullDescription: 'OM Polymer Polyester Rope is the definitive choice for applications where high breaking strength, minimal stretch, and uncompromising abrasion resistance are mandatory. Unlike polyolefin ropes, polyester has a specific gravity of 1.38 (sinks in water) and demonstrates exceptional friction tolerance against winches, capstans, and rough hardware. It retains its full tensile strength when completely submerged and maintains low elongation under sustained heavy tension.',
+    shortDescription: 'Low-stretch, high-tenacity polyester rope in 4 mm to 32 mm diameters built for winches, heavy mooring, and long-term outdoor rigging.',
+    fullDescriptionParagraphs: [
+      'OM Polymer is a Polyester Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% high-tenacity continuous filament polyester (PET), constructed in double-braided or 3-strand hawser profiles in diameters from 4 mm to 32 mm. It is known for its low stretch, superior UV endurance, and high abrasion resistance against winches, capstans, and metal hardware.',
+      'Unlike floating polyolefin lines, polyester has a higher specific gravity (1.38) so it sinks in water while keeping 100% of its tensile strength wet or dry. That makes it a dependable choice for permanent ship mooring, crane winches, heavy equipment pulling, flagpole halyards, and arborist rigging. With a high melting point of around 260°C, it delivers steady control under sustained heavy tension.',
+      'With 13 years of manufacturing experience, we supply buyers across maritime, heavy manufacturing, safety, and rigging industries. You can order it in classic white with navy tracer, solid black, navy blue, silver, or custom colors, packed in coils, spools, or custom packing. Custom diameters and lengths are also available for bulk and export orders.'
+    ],
+    fullDescription: 'OM Polymer is a Polyester Rope manufacturer and supplier based in Dhoraji, Gujarat. We make this rope from 100% high-tenacity continuous filament polyester (PET), constructed in double-braided or 3-strand hawser profiles in diameters from 4 mm to 32 mm. It is known for its low stretch, superior UV endurance, and high abrasion resistance against winches, capstans, and metal hardware. Unlike floating polyolefin lines, polyester has a higher specific gravity (1.38) so it sinks in water while keeping 100% of its tensile strength wet or dry. That makes it a dependable choice for permanent ship mooring, crane winches, heavy equipment pulling, flagpole halyards, and arborist rigging. With a high melting point of around 260°C, it delivers steady control under sustained heavy tension. With 13 years of manufacturing experience, we supply buyers across maritime, heavy manufacturing, safety, and rigging industries. You can order it in classic white with navy tracer, solid black, navy blue, silver, or custom colors, packed in coils, spools, or custom packing. Custom diameters and lengths are also available for bulk and export orders.',
+    highlights: [
+      '4 mm – 32 mm',
+      'Double Braid & 3 Strand',
+      'Low Stretch',
+      'UV & Heat Resistant',
+      'Marine · Industrial · Rigging',
+      'Custom Bulk Orders'
+    ],
+    sectorSummary: 'Marine · Industrial · Rigging',
+    packingSummary: 'Coils, Spools & Custom Packing',
     materialInfo: '100% high-tenacity continuous filament Polyester (PET) fibers. Sinks in water (specific gravity 1.38), high heat resistance with melting point of ~260°C.',
     keyFeatures: [
       'Extremely low elongation (stretch) under heavy sustained working loads',
