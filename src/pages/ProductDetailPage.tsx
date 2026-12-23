@@ -7,8 +7,6 @@ import {
   ChevronDown,
   ArrowLeft,
   Shield,
-  Package,
-  Layers,
   Mail,
   Award,
   Check
@@ -226,12 +224,10 @@ export function ProductDetailPage({ productId, onOpenQuoteModal, onNavigate }: P
         <div className="sticky top-16 sm:top-20 z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-2.5 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xs border-y border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar">
             {[
-              { id: 'overview', label: 'Overview' },
-              { id: 'features', label: 'Key Features' },
               { id: 'applications', label: 'Applications' },
+              { id: 'why-choose', label: 'Why OM POLYMERS' },
               { id: 'export-details', label: 'Export Details' },
-              { id: 'faqs', label: 'FAQs' },
-              { id: 'why-choose', label: 'Why OM POLYMERS' }
+              { id: 'faqs', label: 'FAQs' }
             ].map(tab => (
               <button
                 key={tab.id}
@@ -243,124 +239,6 @@ export function ProductDetailPage({ productId, onOpenQuoteModal, onNavigate }: P
             ))}
           </div>
         </div>
-
-        {/* OVERVIEW & TECHNICAL SPECS */}
-        <section id="overview" className="scroll-mt-36 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div className="lg:col-span-7 space-y-5">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 block mb-1">
-                Product Overview
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                Engineered Quality for {product.name}
-              </h2>
-            </div>
-
-            <div className="space-y-4">
-              {product.fullDescriptionParagraphs.slice(1).map((paragraph, idx) => (
-                <p
-                  key={idx}
-                  className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-[1.8]"
-                >
-                  {paragraph}
-                </p>
-              ))}
-            </div>
-
-            {/* Quick Packing & Sectors */}
-            <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
-                  <Package className="w-4 h-4" />
-                </div>
-                <div className="text-xs sm:text-sm">
-                  <span className="font-bold text-slate-900 dark:text-white block">Packaging Options</span>
-                  <span className="text-slate-600 dark:text-slate-400 leading-snug">{product.packingSummary}</span>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="w-9 h-9 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-                  <Layers className="w-4 h-4" />
-                </div>
-                <div className="text-xs sm:text-sm">
-                  <span className="font-bold text-slate-900 dark:text-white block">Primary Sectors</span>
-                  <span className="text-slate-600 dark:text-slate-400 leading-snug">{product.sectorSummary}</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200/60 dark:border-blue-900/40 space-y-1.5">
-              <h3 className="text-sm font-bold text-blue-900 dark:text-blue-300">
-                Raw Material & Formulation
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                {product.materialInfo}
-              </p>
-            </div>
-          </div>
-
-          <div className="lg:col-span-5 space-y-6">
-            <div className="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-4">
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                Technical Specifications
-              </h3>
-              <dl className="divide-y divide-slate-200/80 dark:divide-slate-700/80 text-xs sm:text-sm">
-                {product.technicalSpecs.map((spec, idx) => (
-                  <div key={idx} className="py-2.5 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 sm:gap-4">
-                    <dt className="text-slate-500 dark:text-slate-400 font-medium shrink-0">{spec.label}</dt>
-                    <dd className="text-slate-900 dark:text-white font-bold sm:text-right break-words">{spec.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            <div className="bg-slate-50 dark:bg-slate-800/60 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-3">
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                Standard & Custom Colours
-              </h3>
-              <div className="flex flex-wrap gap-2">
-                {product.availableColors.map((color, idx) => (
-                  <span
-                    key={idx}
-                    className="px-3 py-1 rounded-md text-xs font-medium bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700"
-                  >
-                    {color}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* KEY FEATURES & PRODUCT ADVANTAGES (8 Numbered Cards) */}
-        <section id="features" className="scroll-mt-36 pt-8 border-t border-slate-200 dark:border-slate-800 space-y-6">
-          <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Key Features & Product Advantages
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-            {product.detailedFeatures.map((feature, idx) => (
-              <div
-                key={idx}
-                className="p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/40 transition-colors flex gap-4 items-start"
-              >
-                <div className="w-9 h-9 rounded-xl bg-blue-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0 tabular-nums shadow-xs">
-                  {String(idx + 1).padStart(2, '0')}
-                </div>
-                <div className="space-y-1.5">
-                  <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug">
-                    {feature.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                    {feature.description}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
 
         {/* APPLICATIONS & WHY CHOOSE OM POLYMERS */}
         <section className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
