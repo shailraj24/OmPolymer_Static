@@ -17,6 +17,8 @@ export function ProductsPage({ onOpenQuoteModal, onNavigate }: ProductsPageProps
       const query = searchQuery.toLowerCase().trim();
       const matchesSearch = !query || 
         product.name.toLowerCase().includes(query) ||
+        product.seoHeadline.toLowerCase().includes(query) ||
+        product.seoSubtitle.toLowerCase().includes(query) ||
         product.polymerType.toLowerCase().includes(query) ||
         product.shortDescription.toLowerCase().includes(query) ||
         product.applications.some(a => a.toLowerCase().includes(query));
