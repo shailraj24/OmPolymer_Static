@@ -40,6 +40,7 @@ export interface Product {
   technicalSpecs: { label: string; value: string }[];
   availableColors: string[];
   image: string;
+  gallery?: string[];
   alt: string;
 }
 
@@ -198,9 +199,14 @@ export const PRODUCTS: Product[] = [
       { label: 'Buoyancy', value: 'Positive (Floats in water)' },
       { label: 'UV Resistance', value: 'High (HALS UV Stabilized)' }
     ],
-    availableColors: ['Ocean Blue', 'Dark Green', 'Fluorescent Yellow', 'Bright Orange', 'Natural White'],
-    image: '/assets/images/products/pe-fishing-twine.jpg',
-    alt: 'High-tenacity PE Fishing Twine on spool manufactured by OM POLYMERS Gujarat'
+    availableColors: ['Ocean Blue', 'Dark Green', 'Fluorescent Yellow', 'Bright Orange', 'Red / Pink', 'Natural White'],
+    image: '/assets/aistudio/Alibaba97dee5088692c53fc1eafa996530f207_original_842df11e.png',
+    gallery: [
+      '/assets/aistudio/Alibaba97dee5088692c53fc1eafa996530f207_original_842df11e.png',
+      '/assets/aistudio/IMG-20260807-WA0034.jpg_d4344abe.jpeg',
+      '/assets/aistudio/IMG-20260807-WA0033.jpg_4ff0e81e.jpeg'
+    ],
+    alt: 'High-tenacity PE Fishing Twine multi-colour hanks manufactured by OM POLYMERS Gujarat'
   },
   {
     id: 'pe-twisted-twine',
@@ -355,9 +361,14 @@ export const PRODUCTS: Product[] = [
       { label: 'Moisture Regain', value: '< 0.05% (Non-hygroscopic)' },
       { label: 'Melting Point', value: '130°C - 135°C' }
     ],
-    availableColors: ['Bright Orange', 'Industrial Blue', 'Yellow', 'White', 'Black'],
-    image: '/assets/images/products/pe-twisted-twine.jpg',
-    alt: 'PE Twisted Twine coil and spool by OM POLYMERS'
+    availableColors: ['Bright Orange', 'Industrial Blue', 'Yellow', 'Red', 'Green', 'White', 'Black'],
+    image: '/assets/aistudio/twine_spools_separate_3871b392.png',
+    gallery: [
+      '/assets/aistudio/twine_spools_separate_3871b392.png',
+      '/assets/aistudio/IMG-20261119-WA0038.jpg_98278739.jpeg',
+      '/assets/aistudio/file_00000000dc988211bdb23e6dcd3626c1_124729ec.png'
+    ],
+    alt: 'PE Twisted Twine spools, coils, and multi-color packs by OM POLYMERS'
   },
   {
     id: 'polyethylene-rope',
@@ -513,9 +524,18 @@ export const PRODUCTS: Product[] = [
       { label: 'Specific Gravity', value: '0.95 (Floats)' },
       { label: 'Elongation at Break', value: 'Approx. 20% - 25%' }
     ],
-    availableColors: ['Vibrant Yellow', 'Ocean Blue', 'Emerald Green', 'Orange', 'White'],
-    image: '/assets/images/products/polyethylene-rope.jpg',
-    alt: 'Polyethylene PE Rope coil in vibrant yellow manufactured by OM POLYMERS'
+    availableColors: ['Vibrant Yellow', 'Ocean Blue', 'Emerald Green', 'Orange', 'Red', 'White'],
+    image: '/assets/aistudio/1794894139266_a0574bbb.png',
+    gallery: [
+      '/assets/aistudio/1794894139266_a0574bbb.png',
+      '/assets/aistudio/1794894132261_640a39c0.png',
+      '/assets/aistudio/1794894116565_ac759653.png',
+      '/assets/aistudio/1794894110445_58da913c.png',
+      '/assets/aistudio/1794894045973_78c4d536.png',
+      '/assets/aistudio/IMG-20260915-WA0028.jpg_11cd4e30.jpeg',
+      '/assets/aistudio/IMG-20261130-WA0028.jpg_6a0819d5.jpeg'
+    ],
+    alt: 'Polyethylene PE Rope coils in yellow, blue, orange, red, and green by OM POLYMERS'
   },
   {
     id: 'polypropylene-rope',
@@ -676,8 +696,16 @@ export const PRODUCTS: Product[] = [
       { label: 'Melting Temperature', value: '165°C' }
     ],
     availableColors: ['Royal Blue', 'Bright Yellow', 'Signal Red', 'Green', 'Black', 'White'],
-    image: '/assets/images/products/polypropylene-rope.jpg',
-    alt: 'Polypropylene PP 3-strand blue rope coil by OM POLYMERS Gujarat'
+    image: '/assets/aistudio/1794894164884_e2a7a5b3.png',
+    gallery: [
+      '/assets/aistudio/1794894164884_e2a7a5b3.png',
+      '/assets/aistudio/1794894437210_ed75bb95.png',
+      '/assets/aistudio/1794894504894_b524ebfd.png',
+      '/assets/aistudio/IMG-20261119-WA0036.jpg_c012bca0.jpeg',
+      '/assets/aistudio/1794894222752_53d174b0.png',
+      '/assets/aistudio/1794894363478_0594c477.png'
+    ],
+    alt: 'Polypropylene PP Rope coils in white and yellow with blue and red tracers by OM POLYMERS'
   },
   {
     id: 'baler-twine',
@@ -1142,8 +1170,13 @@ export const PRODUCTS: Product[] = [
       { label: 'Abrasion Grade', value: 'Heavy Duty Commercial' }
     ],
     availableColors: ['Yellow with Black Tracers (Tiger Pattern)'],
-    image: '/assets/images/products/polypropylene-tiger-rope.jpg',
-    alt: 'Polypropylene Tiger Rope with yellow and black spiral pattern by OM POLYMERS'
+    image: '/assets/aistudio/Alibaba4a7ca9d6a21cd1614cc841a0ad97002e_original_1c88d4fb.png',
+    gallery: [
+      '/assets/aistudio/Alibaba4a7ca9d6a21cd1614cc841a0ad97002e_original_1c88d4fb.png',
+      '/assets/aistudio/IMG_20260819_152718.jpg_2e19e1c0.jpeg',
+      '/assets/aistudio/IMG_20260819_152759.jpg_5cd6881e.jpeg'
+    ],
+    alt: 'Polypropylene Tiger Rope coils in yellow and black spiral pattern by OM POLYMERS'
   },
   {
     id: 'hdpe-tarpaulin',
@@ -1309,8 +1342,14 @@ export const PRODUCTS: Product[] = [
       { label: 'Eyelet Spacing', value: 'Approx. 1 meter intervals on reinforced edges' }
     ],
     availableColors: ['Blue', 'Black', 'Yellow', 'Orange', 'White', 'Silver', 'Green', 'Custom Colors'],
-    image: '/assets/images/products/hdpe-tarpaulin.jpg',
-    alt: 'Heavy duty waterproof HDPE Tarpaulin with brass eyelets by OM POLYMERS'
+    image: '/assets/aistudio/IMG-20260801-WA0055.jpg_2d07c398.jpeg',
+    gallery: [
+      '/assets/aistudio/IMG-20260801-WA0055.jpg_2d07c398.jpeg',
+      '/assets/aistudio/IMG-20260714-WA0069.jpg_863d1d7f.jpeg',
+      '/assets/aistudio/IMG-20260714-WA0067.jpg_fc83e8da.jpeg',
+      '/assets/aistudio/IMG-20260714-WA0073.jpg_e82d5b43.jpeg'
+    ],
+    alt: 'Heavy duty waterproof HDPE Tarpaulin sheets and rolls with reinforced eyelets by OM POLYMERS'
   },
   {
     id: 'polyester-rope',
